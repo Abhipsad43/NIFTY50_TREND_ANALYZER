@@ -12,9 +12,6 @@ from datetime import datetime, date
 st.set_page_config(page_title="NIFTY 50 | Market Intelligence", page_icon="📈", layout="wide", initial_sidebar_state="expanded")
 
 st.markdown("""
-
-
-st.markdown("""
 <style>
 .creator-bar {
     text-align: right;
