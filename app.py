@@ -14,6 +14,23 @@ st.set_page_config(page_title="NIFTY 50 | Market Intelligence", page_icon="📈"
 
 st.markdown("""
 <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+    --bg: #08111f;
+    --panel: #101d30;
+    --muted: #91a3b9;
+    --white: #eef5ff;
+    --green: #19d3a2;
+    --red: #ff647c;
+    --blue: #63a8ff;
+    --line: rgba(148,163,184,.16);
+}
+
+html, body, [class*="css"] {
+    font-family: 'DM Sans', sans-serif;
+}
+
 .creator-bar {
     text-align: right;
     font-size: 14px;
@@ -22,10 +39,7 @@ st.markdown("""
     padding: 10px;
     letter-spacing: 1px;
 }
-
-.creator-bar span {
-    color: #19d3a2;
-}
+.creator-bar span { color: #19d3a2; }
 
 .welcome-box {
     padding: 25px;
@@ -36,10 +50,7 @@ st.markdown("""
     animation: welcome 1.5s ease-out;
     margin-bottom: 20px;
 }
-
-.welcome-box h1 {
-    color: #19d3a2;
-}
+.welcome-box h1, .thankyou-box h2 { color: #19d3a2; }
 
 .thankyou-box {
     padding: 25px;
@@ -50,90 +61,70 @@ st.markdown("""
     margin: 20px 0;
 }
 
-.thankyou-box h2 {
-    color: #19d3a2;
-}
-
 @keyframes welcome {
-    from {
-        opacity: 0;
-        transform: translateY(-25px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+    from { opacity: 0; transform: translateY(-25px); }
+    to { opacity: 1; transform: translateY(0); }
 }
-</style>
-""", unsafe_allow_html=True)
 
-</style>
-st.markdown("""
-.welcome-box {
-    padding: 25px;
-    text-align: center;
-    border-radius: 18px;
-    background: linear-gradient(120deg, #102b46, #075b50);
-    border: 1px solid #19d3a2;
-    animation: welcome 1.5s ease-out;
+.stApp {
+    background: radial-gradient(circle at 82% 0%, rgba(40,104,160,.16), transparent 28%), linear-gradient(135deg,#07101d 0%,#0a1525 55%,#08111f 100%);
+    color: var(--white);
+}
+[data-testid="stHeader"] { background: rgba(8,17,31,.85); }
+[data-testid="stSidebar"] {
+    background: #0b1727;
+    border-right: 1px solid var(--line);
+}
+[data-testid="stSidebar"] * { color: #eaf2ff; }
+.block-container { padding-top: 1.5rem; padding-bottom: 3rem; max-width: 1550px; }
+h1, h2, h3 {
+    font-family: 'Space Grotesk', sans-serif !important;
+    color: var(--white) !important;
+}
+p, label, .stCaption { color: var(--muted); }
+.hero {
+    padding: 28px 30px;
+    border: 1px solid rgba(99,168,255,.22);
+    border-radius: 22px;
+    background: linear-gradient(115deg,rgba(21,49,78,.96),rgba(13,29,48,.88));
+    box-shadow: 0 18px 55px rgba(0,0,0,.22);
     margin-bottom: 20px;
 }
-
-.welcome-box h1 {
-    color: #19d3a2;
+.eyebrow {
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
 }
-
-.thankyou-box {
-    padding: 25px;
-    text-align: center;
+.hero-title {
+    font: 700 32px 'Space Grotesk', sans-serif;
+    color: #f3f8ff;
+    margin: 0;
+}
+.hero-sub { color: #a9bbd1; margin-top: 8px; font-size: 14px; }
+.panel {
+    background: rgba(16,29,48,.88);
+    border: 1px solid var(--line);
     border-radius: 18px;
-    background: #102b46;
-    border: 1px solid #19d3a2;
-    margin: 20px 0;
+    padding: 18px 20px;
+    margin-bottom: 14px;
 }
-
-.thankyou-box h2 {
-    color: #19d3a2;
+.stButton button {
+    background: linear-gradient(90deg,#087f68,#10b98d);
+    color: white;
+    border: 0;
+    border-radius: 10px;
+    font-weight: 700;
 }
-
-@keyframes welcome {
-    from {
-        opacity: 0;
-        transform: translateY(-25px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
+.stButton button:hover { border: 1px solid #54e7c0; color: white; }
+hr { border-color: var(--line); }
+footer, #MainMenu { visibility: hidden; }
 </style>
 """, unsafe_allow_html=True)
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
-:root{--bg:#08111f;--panel:#101d30;--muted:#91a3b9;--white:#eef5ff;--green:#19d3a2;--red:#ff647c;--blue:#63a8ff;--line:rgba(148,163,184,.16)}
-html,body,[class*="css"]{font-family:'DM Sans',sans-serif}
-st.markdown("""
-      .stApp{background:radial-gradient(circle at 82% 0%,rgba(40,104,160,.16),transparent 28%),linear-gradient(135deg,#07101d 0%,#0a1525 55%,#08111f 100%);color:var(--white)}
-[data-testid="stHeader"]{background:rgba(8,17,31,.85)}
-[data-testid="stSidebar"]{background:#0b1727;border-right:1px solid var(--line)}
-[data-testid="stSidebar"] *{color:#eaf2ff}
-.block-container{padding-top:1.5rem;padding-bottom:3rem;max-width:1550px}
-h1,h2,h3{font-family:'Space Grotesk',sans-serif!important;color:var(--white)!important}
-p,label,.stCaption{color:var(--muted)}
-.hero{padding:28px 30px;border:1px solid rgba(99,168,255,.22);border-radius:22px;background:linear-gradient(115deg,rgba(21,49,78,.96),rgba(13,29,48,.88));box-shadow:0 18px 55px rgba(0,0,0,.22);margin-bottom:20px}
-.eyebrow{color:var(--green);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
-.hero-title{font:700 32px 'Space Grotesk',sans-serif;color:#f3f8ff;margin:0}
-.hero-sub{color:#a9bbd1;margin-top:8px;font-size:14px}
-.panel{background:rgba(16,29,48,.88);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin-bottom:14px}
-.stButton button{background:linear-gradient(90deg,#087f68,#10b98d);color:white;border:0;border-radius:10px;font-weight:700}
-.stButton button:hover{border:1px solid #54e7c0;color:white}
-hr{border-color:var(--line)}
-footer{visibility:hidden}#MainMenu{visibility:hidden}
-</style>
-""", unsafe_allow_html=True)
-
-# NIFTY 50 constituent snapshot: 22 Dec 2026. Membership can change at index reviews.
+# NIFTY 50 constituent snapshot: 23 Dec 2026. Membership can change at index reviews.
 companies = [
     ("ADANIENT","Adani Enterprises","Metals & Mining"),
     ("ADANIPORTS","Adani Ports","Services"),
@@ -209,7 +200,7 @@ def get_market_data(period):
 
 def rsi(series, window=14):
     delta=series.diff(); gain=delta.clip(lower=0).rolling(window).mean(); loss=(-delta.clip(upper=0)).rolling(window).mean()
-    rs=gain/loss.replace(0, pd.NA)
+    rs = gain / loss.replace(0, float("nan"))
     return 100-(100/(1+rs))
 
 def calc_macd(series):
