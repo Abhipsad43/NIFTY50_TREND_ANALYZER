@@ -93,7 +93,6 @@ st.markdown("""
 
 </style>
 """, unsafe_allow_html=True)
-<style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
 :root{--bg:#08111f;--panel:#101d30;--muted:#91a3b9;--white:#eef5ff;--green:#19d3a2;--red:#ff647c;--blue:#63a8ff;--line:rgba(148,163,184,.16)}
 html,body,[class*="css"]{font-family:'DM Sans',sans-serif}
