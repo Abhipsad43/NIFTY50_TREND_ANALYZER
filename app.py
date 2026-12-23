@@ -12,6 +12,62 @@ from datetime import datetime, date
 st.set_page_config(page_title="NIFTY 50 | Market Intelligence", page_icon="📈", layout="wide", initial_sidebar_state="expanded")
 
 st.markdown("""
+
+st.markdown("""
+<style>
+.creator-bar {
+    text-align: right;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+    padding: 10px;
+    letter-spacing: 1px;
+}
+
+.creator-bar span {
+    color: #19d3a2;
+}
+
+.welcome-box {
+    padding: 25px;
+    text-align: center;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #102b46, #075b50);
+    border: 1px solid #19d3a2;
+    animation: welcome 1.5s ease-out;
+    margin-bottom: 20px;
+}
+
+.welcome-box h1 {
+    color: #19d3a2;
+}
+
+.thankyou-box {
+    padding: 25px;
+    text-align: center;
+    border-radius: 18px;
+    background: #102b46;
+    border: 1px solid #19d3a2;
+    margin: 20px 0;
+}
+
+.thankyou-box h2 {
+    color: #19d3a2;
+}
+
+@keyframes welcome {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+</style>
+""", unsafe_allow_html=True)
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
 :root{--bg:#08111f;--panel:#101d30;--muted:#91a3b9;--white:#eef5ff;--green:#19d3a2;--red:#ff647c;--blue:#63a8ff;--line:rgba(148,163,184,.16)}
@@ -135,6 +191,28 @@ with st.sidebar:
     st.markdown("---")
     st.caption("DATA SOURCE")
     st.info("Yahoo Finance daily historical data. Quotes may be delayed, incomplete or unavailable. This is an educational project, not an exchange feed.")
+
+
+# CREATOR NAME AT THE TOP
+st.markdown("""
+<div class="creator-bar">
+    CREATED BY <span>ABHIPSA SAHOO</span>
+</div>
+""", unsafe_allow_html=True)
+
+# WELCOME ANIMATION
+if "welcome_seen" not in st.session_state:
+    st.session_state.welcome_seen = True
+
+    st.markdown("""
+    <div class="welcome-box">
+        <h1>WELCOME TO NIFTY 50!</h1>
+        <h3>Market Intelligence Dashboard</h3>
+        <p>Explore India's leading companies,
+        discover market trends and analyse sectors.</p>
+        <p>Let's explore the market together!</p>
+    </div>
+    """, unsafe_allow_html=True)
 
 st.markdown("""<div class="hero"><div class="eyebrow">MARKET INTELLIGENCE • INDIA</div><div class="hero-title">NIFTY 50 ANALYTICS</div><div class="hero-sub">Explore 50 companies, compare market movements, study sectors and practise with a virtual portfolio.</div></div>""",unsafe_allow_html=True)
 
