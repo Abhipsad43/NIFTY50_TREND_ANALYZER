@@ -11,6 +11,7 @@ from datetime import datetime, date
 # ============================================================
 st.set_page_config(page_title="NIFTY 50 | Market Intelligence", page_icon="📈", layout="wide", initial_sidebar_state="expanded")
 
+
 st.markdown("""
 <style>
 .creator-bar {
@@ -40,6 +41,19 @@ st.markdown("""
     color: #19d3a2;
 }
 
+.thankyou-box {
+    padding: 25px;
+    text-align: center;
+    border-radius: 18px;
+    background: #102b46;
+    border: 1px solid #19d3a2;
+    margin: 20px 0;
+}
+
+.thankyou-box h2 {
+    color: #19d3a2;
+}
+
 @keyframes welcome {
     from {
         opacity: 0;
@@ -50,6 +64,9 @@ st.markdown("""
         transform: translateY(0);
     }
 }
+</style>
+""", unsafe_allow_html=True)
+
 </style>
 """, unsafe_allow_html=True)
 st.markdown("""
@@ -93,6 +110,7 @@ st.markdown("""
 
 </style>
 """, unsafe_allow_html=True)
+
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
 :root{--bg:#08111f;--panel:#101d30;--muted:#91a3b9;--white:#eef5ff;--green:#19d3a2;--red:#ff647c;--blue:#63a8ff;--line:rgba(148,163,184,.16)}
 html,body,[class*="css"]{font-family:'DM Sans',sans-serif}
