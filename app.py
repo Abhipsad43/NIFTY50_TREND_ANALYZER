@@ -330,3 +330,11 @@ with tabs[8]:
 st.markdown("---")
 st.caption(f"NIFTY 50 MARKET INTELLIGENCE · Educational analytics project · Yahoo Finance data · Dashboard generated {datetime.now().strftime('%d %b %Y, %H:%M:%S')}")
 st.caption("Not investment advice. Data may be delayed, incomplete or inaccurate. Always verify information with official exchange sources.")
+st.markdown("""
+<hr>
+<div style="text-align:center; padding:15px;">
+    <h4>Created by Abhipsa Sahoo</h4>
+    <p>NIFTY 50 Market Intelligence Dashboard</p>
+    <p>© 2026 | All Rights Reserved</p>
+</div>
+""", unsafe_allow_html=True)
