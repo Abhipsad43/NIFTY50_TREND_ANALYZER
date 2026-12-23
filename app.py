@@ -13,6 +13,7 @@ st.set_page_config(page_title="NIFTY 50 | Market Intelligence", page_icon="📈"
 
 st.markdown("""
 
+
 st.markdown("""
 <style>
 .creator-bar {
@@ -27,6 +28,33 @@ st.markdown("""
 .creator-bar span {
     color: #19d3a2;
 }
+
+.welcome-box {
+    padding: 25px;
+    text-align: center;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #102b46, #075b50);
+    border: 1px solid #19d3a2;
+    animation: welcome 1.5s ease-out;
+    margin-bottom: 20px;
+}
+
+.welcome-box h1 {
+    color: #19d3a2;
+}
+
+@keyframes welcome {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+""", unsafe_allow_html=True)
 
 .welcome-box {
     padding: 25px;
